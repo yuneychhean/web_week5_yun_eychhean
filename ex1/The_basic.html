@@ -1,0 +1,55 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+             background-color: black;
+        }
+        .container{
+            display: grid;
+            grid-template-rows: 1fr 2fr 1fr;
+            gap: 20px;
+            height: 100vh;
+            color: white;
+        }
+    .a ,.b ,.c ,.d , .e ,.f{
+        border: 1px solid black;
+        background-color: blue;
+        border-radius: 4px;
+    }
+    .sub-container{
+        display: grid;
+        grid-template-rows: 1fr;
+        grid-template-columns: 1fr 2fr;
+        gap: 20px;
+    }
+    .sub-container1{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+    .e{
+        display: grid;
+        grid-column-start: 1;
+        grid-column-end: 3;
+    }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="a">a</div>
+        <div class="sub-container">
+            <div class="b">b</div>
+            <div class="sub-container1">
+                <div class="c">c</div>
+                <div class="d">d</div>
+                <div class="e">e</div>
+            </div>
+        </div>
+        <div class="f">f</div>
+    </div>
+    
+</body>
+</html>
